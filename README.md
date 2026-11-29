@@ -62,6 +62,11 @@ I enjoy working at the intersection of **hardware and software**, from sensor-ba
 ---
 
 ## 💡 Featured Projects
+### 📊 Retail Demand Forecasting & Inventory Optimization System
+
+An end-to-end data analytics project that analyzes retail sales, forecasts future demand, and supports inventory planning using Excel, SQL, Python, and Power BI.
+
+**Focus:** Data Analytics • SQL • Python • Time Series Forecasting • Inventory Optimization • Power BI
 
 ### 🔋 EcoSwap – Solar-Powered Battery Exchange System
 
