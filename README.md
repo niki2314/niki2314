@@ -68,6 +68,8 @@ An end-to-end data analytics project that analyzes retail sales, forecasts futur
 
 **Focus:** Data Analytics • SQL • Python • Time Series Forecasting • Inventory Optimization • Power BI
 
+---
+
 ### 🔋 EcoSwap – Solar-Powered Battery Exchange System
 
 An IoT-enabled solar-powered battery exchange concept designed to improve battery accessibility and energy management.
