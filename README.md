@@ -2,7 +2,7 @@
 
 ### Final-Year Electronics and Communication Engineering Student
 
-I'm an Electronics and Communication Engineering student interested in building practical solutions using **Embedded Systems, IoT, VLSI, Artificial Intelligence, and Software Development**.
+I'm an Electronics and Communication Engineering student interested in building practical solutions using **Embedded Systems, IoT, VLSI, Artificial Intelligence, Data Analytics, and Software Development**.
 
 I enjoy working at the intersection of **hardware and software**, from sensor-based embedded systems to AI-powered applications.
 
